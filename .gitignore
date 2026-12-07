@@ -1,0 +1,49 @@
+# Competition data (downloaded via Kaggle CLI; never committed)
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# Generated artifacts
+submissions/
+outputs/
+*.log
+results/synth/corpus_*/
+results/metrics/*.csv.gz
+results/metrics/*.csv
+results/synth/nvarc_sample_puzzles.json
+# vendored external repos / datasets (arc-gen, arc-tgi, BARC, ...)
+third_party/
+# session-local agent config
+.claude/
+# pool corpora and harvests: data, not source (bundled jsonl on Helios)
+results/synth/harvest_arcgen500/
+results/synth/*_pools.jsonl
+results/synth/eval_family_shims/
+results/synth/authored_eval/
+results/synth/authored_eval_new/
+results/synth/eval_rules/
+# kaggle dataset staging (model weights; canonical copy is the kaggle dataset)
+kaggle/ttt_model_stage/
+results_agentic_local/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.ipynb_checkpoints/
+
+# Kaggle credentials (must never be committed)
+kaggle.json
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+docs/references/NVARC/
+blend_build/
+pools/
+results/plots/trainer_state_*.json
